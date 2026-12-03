@@ -1,3 +1,15 @@
+<?php
+/**
+ * Proyecto DWES - Indice de la asignatura.
+ *
+ * Indice de la asignatura Desarrollo Web en Entorno Servidor con un apartado por unidad
+ * y enlaces a la documentacion y a los proyectos de cada tema.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 01/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -11,7 +23,7 @@
 
 <body>
     <header id="inicio">
-            <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
+        <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
         <h1>PROYECTO DWES JUAN RIVERA ORDÓÑEZ</h1>
     </header>
 
@@ -52,7 +64,7 @@
         </section>
 
 
-        <section id="#UD6">
+        <section id="UD6">
             <h2>6.APLICACIONES WEB MULTICAPA</h2>
             
         </section>
