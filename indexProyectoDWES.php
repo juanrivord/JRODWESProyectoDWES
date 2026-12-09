@@ -66,7 +66,7 @@
 
 
         <section id="UD6">
-            <h2>6.APLICACIONES WEB MULTICAPA</h2>
+            <a href="../JRODWESLoginLogoff/index.php"><h2>6.APLICACIONES WEB MULTICAPA</h2></a>
             
         </section>
 
