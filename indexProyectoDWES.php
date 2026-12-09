@@ -67,7 +67,7 @@
 
         <section id="UD6">
             <h2>6.APLICACIONES WEB MULTICAPA</h2>
-            <a href="../JRODWESLoginLogoff/index.php" class="cajas_imagenes">Login Logoff</a>
+            <a href="../JRODWESLoginLogoff/indexLoginLogoff.php" class="cajas_imagenes">Login Logoff</a>
             
         </section>
 
