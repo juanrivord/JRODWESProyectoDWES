@@ -66,7 +66,8 @@
 
 
         <section id="UD6">
-            <a href="../JRODWESLoginLogoff/index.php"><h2>6.APLICACIONES WEB MULTICAPA</h2></a>
+            <h2>6.APLICACIONES WEB MULTICAPA</h2>
+            <a href="../JRODWESLoginLogoff/index.php" class="cajas_imagenes">Proyecto tema 5</a>
             
         </section>
 
